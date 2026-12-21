@@ -1,0 +1,5 @@
+name,amount,date,category
+coffee,4.25,2026-12-01,food
+groceries,20.0,2026-12-02,food
+bus,3.5,2026-12-03,transport
+taxi,12.5,2026-12-03,transport
