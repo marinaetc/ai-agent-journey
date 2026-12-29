@@ -4,7 +4,14 @@ import requests
 import pandas as pd
 import sqlite3
 
-df = pd.read_csv("messy_expenses.csv")
+input_file = "messy_expenses.csv"
+
+try:
+    df = pd.read_csv(input_file)
+except FileNotFoundError:
+    raise SystemExit(f"Error: file not found: {input_file}")
+except Exception as e:
+    raise SystemExit(f"Error: could not read {input_file}: {e}")
 df["name"] = df["name"].str.strip()
 df["category"] = df["category"].str.strip()
 df["date"] = pd.to_datetime(df["date"], format="mixed").dt.strftime("%Y-%m-%d")

@@ -1,7 +1,7 @@
 # Expense Report
 
-Your expenses are tracked in Canadian dollars.
-Food costs total twenty-four dollars and twenty-five cents.
-Transport expenses come to sixteen dollars.
-Food is your largest category of spending overall.
-Your total amount spent overall is forty-and-twenty-five.
+You spent money across two different categories.
+Transportation costs totaled sixteen dollars.
+Food expenses came to twenty-four dollars and twenty-five cents.
+Food was your largest category of spending.
+Your overall total spent was forty-zero dollars and twenty-five cents.
