@@ -1,3 +1,4 @@
+import json
 import os
 import requests
 
@@ -14,3 +15,20 @@ print("Status code:", response.status_code)
 result = response.json()
 text = result["candidates"][0]["content"]["parts"][0]["text"]
 print(text)
+
+data = json.loads(text)
+print(data)
+print("amount:", data["amount"], "| type:", type(data["amount"]))
+
+if isinstance(data["amount"], (int, float)):
+    print("CHECK PASSED: amount is a number")
+else:
+    print("CHECK FAILED: amount is not a number")
+
+fake_text = '{"name": "coffee", "amount": "4.25", "category": "food"}'
+fake_data = json.loads(fake_text)
+print(fake_data)
+if isinstance(fake_data["amount"], (int, float)):
+    print("FAKE CHECK PASSED: amount is a number")
+else:
+    print("FAKE CHECK FAILED: amount is not a number")
